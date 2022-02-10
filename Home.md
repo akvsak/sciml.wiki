@@ -9,7 +9,8 @@ Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781
 First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
 
 **Juila specific DEs**
-Solving Systems of Stochastic PDEs and using GPUs in Julia https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
+
+Solving Systems of Stochastic PDEs and using GPUs in Julia (2019) https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
 
 Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/programming/julia/
 
@@ -17,18 +18,16 @@ Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/p
 
 Stochastic Lifestyle Blog - DE https://www.stochasticlifestyle.com/category/math/differential-equations/
 
-PDEs You Should Know https://www.lucaspauker.com/pdes https://news.ycombinator.com/item?id=30263330
+PDEs You Should Know (2022) https://www.lucaspauker.com/pdes https://news.ycombinator.com/item?id=30263330
 
-Intro to Traffic Flow Modeling and Intelligent Transport Systems https://www.edx.org/course/intro-to-traffic-flow-modeling-and-intelligent-tra
+Intro to Traffic Flow Modeling and Intelligent Transport Systems (2022) https://www.edx.org/course/intro-to-traffic-flow-modeling-and-intelligent-tra
 
 physics informed neural networks https://en.m.wikipedia.org/wiki/Physics-informed_neural_networks
 
-The Unfinished PDE Coffee Table Book https://people.maths.ox.ac.uk/trefethen/pdectb.html
+The Unfinished PDE Coffee Table Book (2001) https://people.maths.ox.ac.uk/trefethen/pdectb.html
 
 Bateman–Burgers equation https://en.wikipedia.org/wiki/Burgers%27_equation
 
 Fermi–Pasta–Ulam–Tsingou problem https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem
 
 Korteweg–De Vries equation https://en.wikipedia.org/wiki/Korteweg%E2%80%93De_Vries_equation
-
-
