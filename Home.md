@@ -8,6 +8,10 @@ Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781
 
 First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
 
+Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
+
+Notes on Diffy Qs: Differential Equations for Engineers (2019) https://aimath.org/textbooks/approved-textbooks/lebl-de/
+
 **Juila specific DEs**
 
 Solving Systems of Stochastic PDEs and using GPUs in Julia (2019) https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
