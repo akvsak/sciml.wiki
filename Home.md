@@ -2,8 +2,18 @@ Welcome to the sciml wiki!
 
 This is for wiki stuff about the sciml project!
 
+**Books:**
 
-Differential Equations:
+Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
+First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
+
+**Juila specific DEs**
+Solving Systems of Stochastic PDEs and using GPUs in Julia https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
+Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/programming/julia/
+
+**Differential Equations:**
+
+Stochastic Lifestyle Blog - DE https://www.stochasticlifestyle.com/category/math/differential-equations/
 
 PDEs You Should Know https://www.lucaspauker.com/pdes https://news.ycombinator.com/item?id=30263330
 
