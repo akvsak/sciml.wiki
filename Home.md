@@ -5,10 +5,12 @@ This is for wiki stuff about the sciml project!
 **Books:**
 
 Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
+
 First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
 
 **Juila specific DEs**
 Solving Systems of Stochastic PDEs and using GPUs in Julia https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
+
 Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/programming/julia/
 
 **Differential Equations:**
