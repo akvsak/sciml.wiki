@@ -8,11 +8,17 @@ Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781
 
 First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
 
-**General DE Books**
+Hands-on Design Patterns and Best Practices with Julia (2020) Tom Kwong https://github.com/PacktPublishing/Hands-on-Design-Patterns-and-Best-Practices-with-Julia
 
-[Current] Ordinary Differential Equations (Dover Books on Mathematics) by Morris Tenenbaum and Harry Pollard | Oct 1, 1985 [MAA Review](https://www.maa.org/press/maa-reviews/ordinary-differential-equations-7)
+Statistics with Julia (2021) - Yoni Nazarathy https://www.waterstones.com/book/statistics-with-julia/yoni-nazarathy/hayden-klok/9783030709006
 
-[Current] Differential Equations with Applications and Historical Notes (Textbooks in Mathematics) 3rd edition Part of: Textbooks in Mathematics (106 Books) | by George F. Simmons | Sep 27, 2016 [MAA Review](https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes)
+Julia - Bit by Bit Programming for Beginners (2021) https://link.springer.com/book/10.1007/978-3-030-73936-2
+
+**General DE Books:**
+
+[Current] Ordinary Differential Equations (1985) Morris Tenenbaum and Harry Pollard https://www.maa.org/press/maa-reviews/ordinary-differential-equations-7
+
+[Current] Differential Equations with Applications and Historical Notes 3rd ed. (2016) George F. Simmons https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes
 
 Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
 
