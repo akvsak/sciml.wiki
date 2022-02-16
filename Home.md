@@ -10,9 +10,9 @@ First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/open
 
 **General DE Books**
 
-[Current] Ordinary Differential Equations (Dover Books on Mathematics) by Morris Tenenbaum and Harry Pollard | Oct 1, 1985
+[Current] Ordinary Differential Equations (Dover Books on Mathematics) by Morris Tenenbaum and Harry Pollard | Oct 1, 1985 [MAA Review](https://www.maa.org/press/maa-reviews/ordinary-differential-equations-7)
 
-[Current] Differential Equations with Applications and Historical Notes (Textbooks in Mathematics) 3rd edition Part of: Textbooks in Mathematics (106 Books) | by George F. Simmons | Sep 27, 2016
+[Current] Differential Equations with Applications and Historical Notes (Textbooks in Mathematics) 3rd edition Part of: Textbooks in Mathematics (106 Books) | by George F. Simmons | Sep 27, 2016 [MAA Review](https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes)
 
 Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
 
