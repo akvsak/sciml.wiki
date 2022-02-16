@@ -2,11 +2,17 @@ Welcome to the sciml wiki!
 
 This is for wiki stuff about the sciml project!
 
-**Books:**
+**Juilia Books:**
 
 Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
 
 First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
+
+**General DE Books**
+
+[Current] Ordinary Differential Equations (Dover Books on Mathematics) by Morris Tenenbaum and Harry Pollard | Oct 1, 1985
+
+[Current] Differential Equations with Applications and Historical Notes (Textbooks in Mathematics) 3rd edition Part of: Textbooks in Mathematics (106 Books) | by George F. Simmons | Sep 27, 2016
 
 Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
 
@@ -18,7 +24,7 @@ Solving Systems of Stochastic PDEs and using GPUs in Julia (2019) https://www.st
 
 Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/programming/julia/
 
-**Differential Equations:**
+**Misc. Differential Equations:**
 
 Stochastic Lifestyle Blog - DE https://www.stochasticlifestyle.com/category/math/differential-equations/
 
