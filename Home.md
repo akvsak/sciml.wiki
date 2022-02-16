@@ -18,7 +18,7 @@ Julia - Bit by Bit Programming for Beginners (2021) https://link.springer.com/bo
 
 [Current] Ordinary Differential Equations (1985) Morris Tenenbaum and Harry Pollard https://www.maa.org/press/maa-reviews/ordinary-differential-equations-7
 
-[Current] Differential Equations with Applications and Historical Notes 3rd ed. (2016) George F. Simmons https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes
+[Current] Differential Equations with Applications and Historical Notes 3rd ed. (2016) George F. Simmons https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes https://math.stackexchange.com/questions/338346/george-simmons-differential-equations-with-applications-and-historical-notes
 
 Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
 
