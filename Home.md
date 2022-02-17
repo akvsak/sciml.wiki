@@ -1,10 +1,20 @@
 Welcome to the sciml wiki!
 
-This is for wiki stuff about the sciml project!
+**Juilia Resources:**
+
+Master List https://julialang.org/learning/books/
+
+Savaksha List https://github.com/svaksha/Julia.jl/blob/master/Resources.md
+
+Julia Workshop https://github.com/crsl4/julia-workshop
+
+Programming with Julia https://www.udemy.com/course/programming-with-julia/
 
 **Juilia Books:**
 
 Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
+
+Algorithms for Optimization (2019) https://algorithmsbook.com/optimization/
 
 First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
 
@@ -13,6 +23,14 @@ Hands-on Design Patterns and Best Practices with Julia (2020) Tom Kwong https://
 Statistics with Julia (2021) - Yoni Nazarathy https://www.waterstones.com/book/statistics-with-julia/yoni-nazarathy/hayden-klok/9783030709006
 
 Julia - Bit by Bit Programming for Beginners (2021) https://link.springer.com/book/10.1007/978-3-030-73936-2
+
+Julia Data Science (2022) https://github.com/JuliaDataScience/JuliaDataScience
+
+Nonlinear Dynamics A Concise Introduction Interlaced with Code (2022) https://link.springer.com/book/9783030910334
+
+Algorithms for Decision Making (2022) https://algorithmsbook.com/
+
+
 
 **General DE Books:**
 
