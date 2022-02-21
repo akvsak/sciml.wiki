@@ -10,6 +10,8 @@ Julia Workshop https://github.com/crsl4/julia-workshop
 
 Programming with Julia https://www.udemy.com/course/programming-with-julia/
 
+SciMLTutorials.jl: Tutorials for Scientific Machine Learning and Differential Equations https://github.com/SciML/SciMLTutorials.jl
+
 **Courses:**
 
 *Programming for Mathematical Applications:*
@@ -20,10 +22,34 @@ Online Book https://robertsweeneyblanco.github.io/Programming_for_Mathematical_A
 
 GitHub https://github.com/robertsweeneyblanco/Programming_for_Mathematical_Applications
 
+*List of MIT Courses using Julia https://github.com/mitmath/julia-mit*
+
+6.172  Performance Engineering of Software Systems https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-172-performance-engineering-of-software-systems-fall-2018/
+
+18.06 Linear Algebra (Spring 2010) http://web.mit.edu/18.06 https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010
+GitHub https://github.com/mitmath/1806
+
+18.303 Linear Partial Differential Equations: Analysis and Numerics (Fall 2014) https://ocw.mit.edu/courses/mathematics/18-303-linear-partial-differential-equations-analysis-and-numerics-fall-2014
+
+18.303 Linear Partial Differential Equations (Fall 2006) https://ocw.mit.edu/courses/mathematics/18-303-linear-partial-differential-equations-fall-2006
+
+GitHub https://github.com/mitmath/18303
+
+18.330 Introduction to Numerical Analysis (Spring 2012) http://math.mit.edu/classes/18.330/ https://ocw.mit.edu/courses/mathematics/18-330-introduction-to-numerical-analysis-spring-2012
+
+18.330 Introduction to Numerical Analysis (Spring 2004) https://ocw.mit.edu/courses/mathematics/18-330-introduction-to-numerical-analysis-spring-2004
+
+GitHub https://github.com/mitmath/18330
+
+18.335J/6.337J: Introduction to Numerical Methods https://ocw.mit.edu/courses/mathematics/18-335j-introduction-to-numerical-methods-spring-2019/ 
+GitHub https://github.com/mitmath/18335
+
+18.337J Parallel Computing (Fall 2011) http://beowulf.csail.mit.edu/18.337 http://courses.csail.mit.edu/18.337/2018/ https://ocw.mit.edu/courses/mathematics/18-337j-parallel-computing-fall-2011
+GitHub https://github.com/mitmath/18337 
 
 
-
-
+18.338J Infinite Random Matrix Theory (Fall 2004) https://ocw.mit.edu/courses/mathematics/18-338j-infinite-random-matrix-theory-fall-2004
+GitHub https://github.com/mitmath/18338 https://github.com/alanedelman/18.338-Eigenvalues-of-Random-Matrices
 
 
 **Juilia Books:**
