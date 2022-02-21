@@ -44,13 +44,53 @@ GitHub https://github.com/mitmath/18330
 18.335J/6.337J: Introduction to Numerical Methods https://ocw.mit.edu/courses/mathematics/18-335j-introduction-to-numerical-methods-spring-2019/ 
 GitHub https://github.com/mitmath/18335
 
-18.337J Parallel Computing (Fall 2011) http://beowulf.csail.mit.edu/18.337 http://courses.csail.mit.edu/18.337/2018/ https://ocw.mit.edu/courses/mathematics/18-337j-parallel-computing-fall-2011
+18.337J Parallel Computing (Fall 2011) http://beowulf.csail.mit.edu/18.337 http://courses.csail.mit.edu/18.337/2018/ https://mitmath.github.io/18337/ https://ocw.mit.edu/courses/mathematics/18-337j-parallel-computing-fall-2011
 GitHub https://github.com/mitmath/18337 
-
 
 18.338J Infinite Random Matrix Theory (Fall 2004) https://ocw.mit.edu/courses/mathematics/18-338j-infinite-random-matrix-theory-fall-2004
 GitHub https://github.com/mitmath/18338 https://github.com/alanedelman/18.338-Eigenvalues-of-Random-Matrices
 
+18.S191/6.S083/22.S092 Introduction to Computational Thinking (Spring 2021) https://computationalthinking.mit.edu/Spring21/ 
+
+18.S191/6.S083/22.S092 Introduction to Computational Thinking (Fall 2020) https://ocw.mit.edu/courses/mathematics/18-s191-introduction-to-computational-thinking-fall-2020/
+
+18.S190/6.S083/22.S092 Introduction to Computational Thinking with Julia, with Applications to Modeling the COVID-19 Pandemic (Spring 2020) https://ocw.mit.edu/courses/mathematics/18-s190-introduction-to-computational-thinking-with-julia-with-applications-to-modeling-the-covid-19-pandemic-spring-2020/
+
+GitHub https://github.com/mitmath/18S191
+
+18.085 Computational Science and Engineering I (Summer 2020) https://ocw.mit.edu/courses/mathematics/18-085-computational-science-and-engineering-i-summer-2020
+
+18.085 Computational Science and Engineering I (Fall 2008) https://ocw.mit.edu/courses/mathematics/18-085-computational-science-and-engineering-i-fall-2008/ 
+
+18.0851 Computational Science and Engineering I (Summer 2020) https://ocw.mit.edu/courses/mathematics/18-085-computational-science-and-engineering-i-summer-2020
+
+18.086 Mathematical Methods for Engineers II (Spring 2006) https://ocw.mit.edu/courses/mathematics/18-086-mathematical-methods-for-engineers-ii-spring-2006
+
+csebook 18.085/0851 - Computational Science And Engineering I (Fall 2018) https://math.mit.edu/classes/18.085/2018FA/index.html 
+
+https://math.mit.edu/classes/index.php?course=086
+
+(Book) Strang - Computational Science and Engineering https://math.mit.edu/~gs/cse/
+
+(Book) Strang - Differential Equations and Linear Algebra https://math.mit.edu/~gs/dela/
+
+dela 18.06 - http://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/
+
+dela 18.06 SC - http://ocw.mit.edu/courses/mathematics/18-06sc-linear-algebra-fall-2011/
+
+dela Learn Differential Equations: Up Close with Gilbert Strang and Cleve Moler http://ocw.mit.edu/resources/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/
+
+Gen Prob. Language https://www.gen.dev/
+
+---
+
+Julia Scientific Programming online course, (Dr. Juan H Klopper, Dr. Henri Laurie) https://www.coursera.org/learn/julia-programming
+
+edx 15.053x, Optimization Methods in Business Analytics MOOC (massive online open course), (Prof. James Orlin) https://www.edx.org/course/optimization-methods-business-analytics-mitx-15-053x
+
+Computational Machine Learning for Scientists and Engineers, University of Michigan, Prof. Raj Rao https://continuum.engin.umich.edu/programs/jumpstart-ml
+
+Applied Computational Linear Algebra for Everyone, University of Michigan, Prof. Raj Rao https://mynerva.io/compla
 
 **Juilia Books:**
 
