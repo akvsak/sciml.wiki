@@ -10,6 +10,22 @@ Julia Workshop https://github.com/crsl4/julia-workshop
 
 Programming with Julia https://www.udemy.com/course/programming-with-julia/
 
+**Courses:**
+
+*Programming for Mathematical Applications:*
+
+UC Berkeley Course Page Spring 2021 MATH 124 001 LEC  https://math.berkeley.edu/courses/spring-2021-math-124-001-lec
+
+Online Book https://robertsweeneyblanco.github.io/Programming_for_Mathematical_Applications/
+
+GitHub https://github.com/robertsweeneyblanco/Programming_for_Mathematical_Applications
+
+
+
+
+
+
+
 **Juilia Books:**
 
 Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
