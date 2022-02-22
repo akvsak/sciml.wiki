@@ -12,7 +12,66 @@ Programming with Julia https://www.udemy.com/course/programming-with-julia/
 
 SciMLTutorials.jl: Tutorials for Scientific Machine Learning and Differential Equations https://github.com/SciML/SciMLTutorials.jl
 
+'An Introduction to Julia' Speaker: Madeleine Udell (Cornell University) https://cornell-ssw.github.io/meetings/2016-10-24
+
+**Juilia Books:**
+
+Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
+
+Algorithms for Optimization (2019) https://algorithmsbook.com/optimization/
+
+First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
+
+Hands-on Design Patterns and Best Practices with Julia (2020) Tom Kwong https://github.com/PacktPublishing/Hands-on-Design-Patterns-and-Best-Practices-with-Julia
+
+Statistics with Julia (2021) - Yoni Nazarathy https://www.waterstones.com/book/statistics-with-julia/yoni-nazarathy/hayden-klok/9783030709006
+
+Julia - Bit by Bit Programming for Beginners (2021) https://link.springer.com/book/10.1007/978-3-030-73936-2
+
+Julia Data Science (2022) https://github.com/JuliaDataScience/JuliaDataScience
+
+Nonlinear Dynamics A Concise Introduction Interlaced with Code (2022) https://link.springer.com/book/9783030910334
+
+Algorithms for Decision Making (2022) https://algorithmsbook.com/
+
+
+**General DE Books:**
+
+[Current] Ordinary Differential Equations (1985) Morris Tenenbaum and Harry Pollard https://www.maa.org/press/maa-reviews/ordinary-differential-equations-7
+
+[Current] Differential Equations with Applications and Historical Notes 3rd ed. (2016) George F. Simmons https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes https://math.stackexchange.com/questions/338346/george-simmons-differential-equations-with-applications-and-historical-notes
+
+Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
+
+Notes on Diffy Qs: Differential Equations for Engineers (2019) https://aimath.org/textbooks/approved-textbooks/lebl-de/
+
+**Juila specific DEs**
+
+Solving Systems of Stochastic PDEs and using GPUs in Julia (2019) https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
+
+Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/programming/julia/
+
+**Misc. Differential Equations:**
+
+Stochastic Lifestyle Blog - DE https://www.stochasticlifestyle.com/category/math/differential-equations/
+
+PDEs You Should Know (2022) https://www.lucaspauker.com/pdes https://news.ycombinator.com/item?id=30263330
+
+Intro to Traffic Flow Modeling and Intelligent Transport Systems (2022) https://www.edx.org/course/intro-to-traffic-flow-modeling-and-intelligent-tra
+
+physics informed neural networks https://en.m.wikipedia.org/wiki/Physics-informed_neural_networks
+
+The Unfinished PDE Coffee Table Book (2001) https://people.maths.ox.ac.uk/trefethen/pdectb.html
+
+Bateman–Burgers equation https://en.wikipedia.org/wiki/Burgers%27_equation
+
+Fermi–Pasta–Ulam–Tsingou problem https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem
+
+Korteweg–De Vries equation https://en.wikipedia.org/wiki/Korteweg%E2%80%93De_Vries_equation
+
 **Courses:**
+
+Julia in the classroom https://julialang.netlify.app/previews/pr794/learning/classes/
 
 *Programming for Mathematical Applications:*
 
@@ -82,6 +141,32 @@ dela Learn Differential Equations: Up Close with Gilbert Strang and Cleve Moler 
 
 Gen Prob. Language https://www.gen.dev/
 
+ECE133A - Applied Numerical Computing https://www.seas.ucla.edu/~vandenbe/ee133a.html
+
+ENGR108: Introduction to Matrix Methods https://web.stanford.edu/class/engr108/
+
+(Book) Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares https://web.stanford.edu/~boyd/vmls/
+
+EE104/CME107: Introduction to Machine Learning http://ee104.stanford.edu/julia.html
+
+AA228/CS238 Decision Making under Uncertainty https://web.stanford.edu/class/aa228/cgi-bin/wp/julia/ 
+
+EE266: Stochastic Control http://ee266.stanford.edu/julia.html
+
+EE263: Introduction to Linear Dynamical Systems http://ee263.stanford.edu/julia.html
+
+MATH661 Scientific Computing I http://mitran-lab.amath.unc.edu/courses/MATH661/MATH661.xhtml
+
+CME 257 - Advanced Topics in Scientific Computing with Julia https://github.com/icme/cme257-advanced-julia
+
+(non-Julia) CME 258 - Libraries for Numerical Linear Algebra and Optimization https://github.com/icme/cme258
+
+(non-Julia) STAT 37830=CAAM 37830 - Scientific Computing with Python https://caam37830.github.io/ https://caam37830.github.io/book/
+
+(non-Julia) Fall 2018 CME 193 - Introduction to Scientific Python https://icme.github.io/cme193/ GitHub https://github.com/icme/cme193
+
+ORIE 4741/5741: Learning with Big Messy Data https://people.orie.cornell.edu/mru8/orie4741/index.html 
+
 ---
 
 Julia Scientific Programming online course, (Dr. Juan H Klopper, Dr. Henri Laurie) https://www.coursera.org/learn/julia-programming
@@ -91,59 +176,3 @@ edx 15.053x, Optimization Methods in Business Analytics MOOC (massive online ope
 Computational Machine Learning for Scientists and Engineers, University of Michigan, Prof. Raj Rao https://continuum.engin.umich.edu/programs/jumpstart-ml
 
 Applied Computational Linear Algebra for Everyone, University of Michigan, Prof. Raj Rao https://mynerva.io/compla
-
-**Juilia Books:**
-
-Mastering Julia (2015) https://www.oreilly.com/library/view/mastering-julia/9781783553310/
-
-Algorithms for Optimization (2019) https://algorithmsbook.com/optimization/
-
-First Semester in Numerical Analysis with Julia (2020) https://open.umn.edu/opentextbooks/textbooks/710
-
-Hands-on Design Patterns and Best Practices with Julia (2020) Tom Kwong https://github.com/PacktPublishing/Hands-on-Design-Patterns-and-Best-Practices-with-Julia
-
-Statistics with Julia (2021) - Yoni Nazarathy https://www.waterstones.com/book/statistics-with-julia/yoni-nazarathy/hayden-klok/9783030709006
-
-Julia - Bit by Bit Programming for Beginners (2021) https://link.springer.com/book/10.1007/978-3-030-73936-2
-
-Julia Data Science (2022) https://github.com/JuliaDataScience/JuliaDataScience
-
-Nonlinear Dynamics A Concise Introduction Interlaced with Code (2022) https://link.springer.com/book/9783030910334
-
-Algorithms for Decision Making (2022) https://algorithmsbook.com/
-
-
-
-**General DE Books:**
-
-[Current] Ordinary Differential Equations (1985) Morris Tenenbaum and Harry Pollard https://www.maa.org/press/maa-reviews/ordinary-differential-equations-7
-
-[Current] Differential Equations with Applications and Historical Notes 3rd ed. (2016) George F. Simmons https://www.maa.org/press/maa-reviews/differential-equations-with-applications-and-historical-notes https://math.stackexchange.com/questions/338346/george-simmons-differential-equations-with-applications-and-historical-notes
-
-Elementary Differential Equations (with Boundary Value Problems) (2013) https://aimath.org/textbooks/approved-textbooks/trench-de/
-
-Notes on Diffy Qs: Differential Equations for Engineers (2019) https://aimath.org/textbooks/approved-textbooks/lebl-de/
-
-**Juila specific DEs**
-
-Solving Systems of Stochastic PDEs and using GPUs in Julia (2019) https://www.stochasticlifestyle.com/solving-systems-stochastic-pdes-using-gpus-julia/
-
-Stochastic Lifestyle Blog - Julia https://www.stochasticlifestyle.com/category/programming/julia/
-
-**Misc. Differential Equations:**
-
-Stochastic Lifestyle Blog - DE https://www.stochasticlifestyle.com/category/math/differential-equations/
-
-PDEs You Should Know (2022) https://www.lucaspauker.com/pdes https://news.ycombinator.com/item?id=30263330
-
-Intro to Traffic Flow Modeling and Intelligent Transport Systems (2022) https://www.edx.org/course/intro-to-traffic-flow-modeling-and-intelligent-tra
-
-physics informed neural networks https://en.m.wikipedia.org/wiki/Physics-informed_neural_networks
-
-The Unfinished PDE Coffee Table Book (2001) https://people.maths.ox.ac.uk/trefethen/pdectb.html
-
-Bateman–Burgers equation https://en.wikipedia.org/wiki/Burgers%27_equation
-
-Fermi–Pasta–Ulam–Tsingou problem https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem
-
-Korteweg–De Vries equation https://en.wikipedia.org/wiki/Korteweg%E2%80%93De_Vries_equation
