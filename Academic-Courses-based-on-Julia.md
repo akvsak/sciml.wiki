@@ -2,6 +2,8 @@ Courses:
 
 Julia in the classroom https://julialang.netlify.app/previews/pr794/learning/classes/
 
+PSU High-Performance Scientific Computing for Astrophysics Astro 528 (Fall 2021) https://psuastro528.github.io/ GitHub https://github.com/PsuAstro528
+
 Programming for Mathematical Applications: 
 
 UC Berkeley Course Page Spring 2021 MATH 124 001 LEC https://math.berkeley.edu/courses/spring-2021-math-124-001-lec
