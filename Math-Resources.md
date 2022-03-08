@@ -36,3 +36,6 @@ Strang, Gilbert. Introduction to Linear Algebra. 5th ed. Wellesley, MA: Wellesle
 Calculus
 
 18.065 / 18.0651  Matrix Methods in Data Analysis, Signal Processing, and Machine Learning https://ocw.mit.edu/courses/mathematics/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/ Prereq 18.06 Strang, Gilbert. Linear Algebra and Learning from Data.
+
+
+MAS 864 The Nature of Mathematical Modeling (2020) http://fab.cba.mit.edu/classes/MAS.864/
